@@ -1,0 +1,18 @@
+{
+  "name": "finsight",
+  "version": "1.0.0",
+  "description": "Finsight - система обліку доходів та витрат компаній",
+  "scripts": {
+    "server": "node server/index.js",
+    "client": "cd client && npx react-scripts start",
+    "install-all": "npm install && cd client && npm install",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "cors": "^2.8.5",
+    "express-session": "^1.17.3",
+    "dotenv": "^16.3.1"
+  }
+}
